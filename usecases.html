@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools – Use Cases</title>
+    <style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background: linear-gradient(135deg, #99cae1, #a4c2d8);
+        color: #222;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 35px;
+        font-size: 32px;
+        color: #1a1a1a;
+        font-weight: 700;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+        gap: 25px;
+        padding: 10px;
+    }
+
+    .card {
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 18px;
+        border: 1px solid #e1e4eb;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        transition: all 0.35s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(0,123,255,0.07), transparent 70%);
+        transform: scale(0);
+        opacity: 0;
+        transition: 0.4s ease;
+    }
+
+    .card:hover::before {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    .card:hover {
+        transform: translateY(-7px) scale(1.02);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+        border-color: #d0d7e2;
+    }
+
+    .card h2 {
+        margin-top: 0;
+        font-size: 24px;
+        color: #0c1a3a;
+        font-weight: 700;
+        margin-bottom: 12px;
+    }
+
+    ul {
+        padding-left: 18px;
+        margin: 0;
+    }
+
+    li {
+        margin-bottom: 8px;
+        line-height: 1.6;
+        color: #333;
+        font-size: 15.5px;
+    }
+
+    li::marker {
+        color: #0073ff;
+        font-weight: bold;
+    }
+    /* ----------- NAVBAR ----------- */
+.navbar {
+    width: 100%;
+    padding: 10px 30px;
+    margin:0px 0px 0px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+    font-size: small;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+}
+
+.logo .ai {
+    font-weight: 800;
+    color: #00eaff;
+}
+
+.logo .pedia {
+    font-style: italic;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    padding: 8px 14px;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    background: #00eaff;
+    color: #000;
+    font-weight: 600;
+}
+
+</style>
+
+
+      
+</head>
+<body>
+ <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="ai">AI</span><span class="pedia">pedia</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="ai-details.html">AIs Details</a></li>
+            <li><a href="comparison.html">AIs Comparison</a></li>
+            <li><a href="usecases.html">AIs Usecases</a></li>
+        </ul>
+    </nav>
+    <h1>Top AI Tools – Key Use Cases</h1>
+
+    <div class="grid">
+
+        <!-- ChatGPT -->
+        <div class="card">
+            <h2>ChatGPT</h2>
+            <ul>
+                <li>Conversation, explanation & tutoring</li>
+                <li>Coding help, debugging & documentation</li>
+                <li>Content writing (blogs, emails, notes)</li>
+                <li>Idea generation & brainstorming</li>
+                <li>Data analysis & summarization</li>
+            </ul>
+        </div>
+
+        <!-- Google Gemini -->
+        <div class="card">
+            <h2>Google Gemini</h2>
+            <ul>
+                <li>Image understanding & analysis</li>
+                <li>Web-based factual reasoning</li>
+                <li>Multimodal tasks (text + image)</li>
+                <li>Search integrated responses</li>
+                <li>Study assistance & real-time research</li>
+            </ul>
+        </div>
+
+        <!-- Microsoft Copilot -->
+        <div class="card">
+            <h2>Microsoft Copilot</h2>
+            <ul>
+                <li>Microsoft Office automation (Word/Excel/PPT)</li>
+                <li>Windows assistance (settings, actions)</li>
+                <li>Coding suggestions in VS Code</li>
+                <li>Search-powered answers</li>
+                <li>Meeting notes & productivity tasks</li>
+            </ul>
+        </div>
+
+        <!-- Claude -->
+        <div class="card">
+            <h2>Claude</h2>
+            <ul>
+                <li>Long document reading & analysis</li>
+                <li>Technical writing & research</li>
+                <li>Creative content generation</li>
+                <li>High-accuracy reasoning</li>
+                <li>Safe chat-based assistance</li>
+            </ul>
+        </div>
+
+        <!-- Perplexity -->
+        <div class="card">
+            <h2>Perplexity</h2>
+            <ul>
+                <li>Real-time web research</li>
+                <li>Cited factual answers</li>
+                <li>Topic exploration & search summarization</li>
+                <li>Scientific information lookup</li>
+                <li>Latest news + data insights</li>
+            </ul>
+        </div>
+
+        <!-- Blackbox AI -->
+        <div class="card">
+            <h2>Blackbox AI</h2>
+            <ul>
+                <li>Code autocomplete & suggestions</li>
+                <li>Code search from repositories</li>
+                <li>Bug fixing & optimization</li>
+                <li>Multiple-language support for developers</li>
+                <li>AI pair programming</li>
+            </ul>
+        </div>
+
+        <!-- Meta Llama -->
+        <div class="card">
+            <h2>Meta Llama</h2>
+            <ul>
+                <li>Open-source development</li>
+                <li>Custom model fine-tuning</li>
+                <li>Lightweight
